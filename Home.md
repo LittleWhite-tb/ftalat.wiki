@@ -18,4 +18,6 @@ To estimate the time required to go from frequency f1 to frequency f2 on your ma
 
 If you do it for all the available frequencies, then you will be able to plot nice graphs like this one:
 
-![http://wiki.ftalat.googlecode.com/git/SandyBridge.png](http://wiki.ftalat.googlecode.com/git/SandyBridge.png)
+<p align='center'>
+[[https://raw.githubusercontent.com/wiki/LittleWhite-tb/ftalat/images/SandyBridge.png]]
+</p>
